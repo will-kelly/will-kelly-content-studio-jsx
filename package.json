@@ -1,0 +1,25 @@
+{
+  "name": "will-kelly-content-studio",
+  "private": true,
+  "version": "2.0.0",
+  "type": "module",
+  "description": "A voice-gated writing studio for enterprise tech content, built on the Claude API. Nine modes, coded gate checks, and a claims ledger.",
+  "author": "Will Kelly (https://github.com/will-kelly)",
+  "license": "MIT",
+  "engines": { "node": ">=22.9" },
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "start": "node --env-file-if-exists=.env.local server.js",
+    "test": "node --test \"tests/*.test.js\""
+  },
+  "dependencies": {
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.3.4",
+    "vite": "^6.0.7"
+  }
+}
